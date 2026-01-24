@@ -8,6 +8,10 @@
     font-family: "Roboto", Arial, sans-serif;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 
 /* Headings / Titles */
 
@@ -1449,8 +1453,8 @@ p {
         font-size: 18px;
     }
     .hero-sect i {
-        font-size: 28px;
-        padding-left: 4px;
+        font-size: 24px;
+        padding-left: 2px;
         margin-right: 6px;
         margin-top: 20px;
     }
